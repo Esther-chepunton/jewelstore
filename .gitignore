@@ -1,0 +1,10 @@
+# local verification runs (Chrome profiles, screenshots)
+.hero-verify/
+# pre-rebuild copy of the site
+_backup-*/
+# editor settings
+.vscode/
+.cursor/
+node_modules/
+.DS_Store
+Thumbs.db

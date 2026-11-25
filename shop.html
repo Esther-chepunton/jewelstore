@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Shop — Korava Fine Jewelry</title>
+    <meta name="description" content="Shop Korava rings, necklaces, earrings, and bracelets. Fine jewelry in gold, diamonds, and pearls." />
+    <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>◆</text></svg>" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=Newsreader:ital,opsz,wght@0,6..72,300..600;1,6..72,300..500&display=swap" rel="stylesheet" />
+    <link rel="stylesheet" href="css/styles.css?v=20261126b" />
+  </head>
+  <body data-page="shop">
+    <main>
+      <section class="page-hero wrap">
+        <p class="eyebrow">The collection</p>
+        <h1>Shop</h1>
+        <p class="lede">Eight pieces, four collections. Click any piece for details, or add it straight to your bag.</p>
+      </section>
+
+      <section class="section" style="padding-top: 0">
+        <div class="wrap">
+          <div class="toolbar" data-reveal>
+            <div class="filters" role="tablist" aria-label="Collections">
+              <button type="button" class="chip is-active" data-filter="all">All</button>
+              <button type="button" class="chip" data-filter="rings">Rings</button>
+              <button type="button" class="chip" data-filter="necklaces">Necklaces</button>
+              <button type="button" class="chip" data-filter="earrings">Earrings</button>
+              <button type="button" class="chip" data-filter="bracelets">Bracelets</button>
+            </div>
+            <div class="tools">
+              <label class="sr-only" for="search">Search</label>
+              <input id="search" type="search" placeholder="Search pieces" data-search />
+              <label class="sr-only" for="sort">Sort</label>
+              <select id="sort" data-sort>
+                <option value="featured">Featured</option>
+                <option value="price-asc">Price, low to high</option>
+                <option value="price-desc">Price, high to low</option>
+                <option value="name">Name</option>
+              </select>
+            </div>
+          </div>
+          <p class="results-count" data-results></p>
+          <div class="product-grid" data-shop-grid></div>
+        </div>
+      </section>
+    </main>
+
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/gsap.min.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/ScrollTrigger.min.js"></script>
+    <script src="https://unpkg.com/lenis@1.1.13/dist/lenis.min.js"></script>
+    <script src="js/products.js?v=20261126b"></script>
+    <script src="js/app.js?v=20261126b"></script>
+    <script src="js/pages.js?v=20261126b"></script>
+    <script src="js/motion.js?v=20261126b"></script>
+  </body>
+</html>

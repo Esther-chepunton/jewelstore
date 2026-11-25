@@ -1,0 +1,169 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Korava</title>
+    <meta name="description" content="Korava is a small jewellery house in New York. Four goldsmiths, one gemologist, and a salon above the workshop." />
+    <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>◆</text></svg>" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=Newsreader:ital,opsz,wght@0,6..72,300..600;1,6..72,300..500&display=swap" rel="stylesheet" />
+    <link rel="stylesheet" href="css/styles.css?v=20261126b" />
+  </head>
+  <body data-page="home">
+    <main>
+      <!-- Hero -->
+      <section class="hero" data-hero>
+        <div class="wrap hero-grid">
+          <div class="hero-copy">
+            <h1 class="hero-title">
+              <span class="line"><span data-line>The art</span></span>
+              <span class="line"><span data-line>of subtlety.</span></span>
+            </h1>
+            <p class="hero-intro" data-hero-item>
+              Korava is a small house in New York — four goldsmiths, one gemologist, and a salon upstairs from
+              the workshop. We make jewellery you forget you're wearing, until someone leans in.
+            </p>
+            <p class="hero-links" data-hero-item>
+              <a href="#pieces">See the pieces</a>
+              <a href="contact.html">Come and visit</a>
+            </p>
+          </div>
+
+          <figure class="hero-figure" data-hero-figure>
+            <div class="bust" role="img" aria-label="White sculptural bust wearing a small diamond drop earring and a solitaire pendant.">
+              <img class="bust-base" src="images/hero scalpture.png" alt="" width="375" height="666" fetchpriority="high" />
+              <img class="bust-look" data-hero-look src="images/jewellery.png" alt="" width="375" height="666" />
+            </div>
+            <figcaption data-hero-item>Diamond drop and solitaire pendant, 14k gold. About as much as most people need.</figcaption>
+          </figure>
+        </div>
+      </section>
+
+      <!-- Try-on -->
+      <section class="tryon" id="look" data-tryon aria-labelledby="tryon-title">
+        <div class="tryon-pin" data-tryon-pin>
+          <div class="tryon-side">
+            <h2 id="tryon-title" class="tryon-title">Same neckline,<br />three ways.</h2>
+            <ul class="tryon-steps" data-tryon-steps></ul>
+          </div>
+
+          <div class="tryon-stage">
+            <div class="bust bust-lg" data-tryon-bust role="img" aria-label="The same bust shown bare, then with day jewellery, then with evening jewellery.">
+              <img class="bust-base" src="images/hero scalpture.png" alt="" width="375" height="666" loading="lazy" />
+            </div>
+          </div>
+
+          <div class="tryon-copy" data-tryon-copy aria-live="polite"></div>
+        </div>
+      </section>
+
+      <!-- Letter -->
+      <section class="letter" id="story" aria-labelledby="letter-title">
+        <div class="wrap letter-grid">
+          <h2 id="letter-title" class="letter-title" data-reveal>A note from the bench</h2>
+          <div class="letter-body" data-reveal>
+            <p>
+              I trained in Antwerp and came home wanting to make jewellery you could wear to the market and to a
+              wedding without changing a thing. Our first collection was twelve pieces. I still think twelve is a
+              good number.
+            </p>
+            <p>
+              Nothing here is split across a production line. Each piece is drawn at the bench, cast in recycled
+              gold, set under the loupe, and signed inside the band by whoever made it. If something isn't right,
+              it gets made again.
+            </p>
+            <p>
+              The workshop is upstairs from the salon. If you come in and listen, you can hear the files.
+            </p>
+            <p class="signature">Anya Korava</p>
+          </div>
+        </div>
+      </section>
+
+      <!-- Pieces index -->
+      <section class="pieces" id="pieces" data-pieces aria-labelledby="pieces-title">
+        <div class="wrap pieces-grid">
+          <div class="pieces-list-col">
+            <header class="pieces-head" data-reveal>
+              <h2 id="pieces-title">The pieces</h2>
+              <p>Eight at the moment. Point at a name to see it, click to look closer.</p>
+            </header>
+            <ol class="pieces-list" data-pieces-list></ol>
+            <p class="pieces-more" data-reveal><a href="shop.html">Browse by ring, necklace, earring or bracelet</a></p>
+          </div>
+          <div class="pieces-plate-col">
+            <figure class="plate" data-plate aria-hidden="true">
+              <div class="plate-frame" data-plate-frame></div>
+              <figcaption class="plate-note" data-plate-note></figcaption>
+            </figure>
+          </div>
+        </div>
+      </section>
+
+      <!-- One thing -->
+      <section class="spotlight" data-spotlight aria-labelledby="spot-title">
+        <div class="wrap spotlight-grid">
+          <figure class="spotlight-figure">
+            <img data-spot-img src="images/statement2.png" alt="Serpentine Cuff in 18k yellow gold, coiled in a spiral." width="500" height="500" loading="lazy" />
+          </figure>
+          <div class="spotlight-copy">
+            <h2 id="spot-title" data-reveal>If you only buy one thing</h2>
+            <p data-reveal>
+              Make it the Serpentine Cuff. It coils once up the arm and does the work of a whole outfit — wear it
+              with a plain black dress and nothing else.
+            </p>
+            <p data-reveal>
+              Hammered by hand in 18k yellow gold, open at the back so it slips on without a clasp. $1,120.
+            </p>
+            <p class="hero-links" data-reveal>
+              <button type="button" data-open="serpentine-cuff">Look closer</button>
+              <button type="button" data-add="serpentine-cuff">Add it to your bag</button>
+            </p>
+          </div>
+        </div>
+      </section>
+
+      <!-- Voices -->
+      <section class="voices" aria-labelledby="voices-title">
+        <div class="wrap">
+          <h2 id="voices-title" class="voices-title" data-reveal>What people write to us</h2>
+          <div class="voices-grid">
+            <blockquote class="voice voice-a" data-reveal>
+              <p>The Aurora is the only ring I haven't taken off in three years. It still looks newly made.</p>
+              <cite>Elena, about her Aurora Solitaire</cite>
+            </blockquote>
+            <blockquote class="voice voice-b" data-reveal>
+              <p>They reset my grandmother's diamonds as if they had always belonged in this century.</p>
+              <cite>James, after an heirloom reset</cite>
+            </blockquote>
+            <blockquote class="voice voice-c" data-reveal>
+              <p>Quiet jewellery. People only notice when they're close enough to talk.</p>
+              <cite>Sofia, who wears the pearl studs daily</cite>
+            </blockquote>
+          </div>
+        </div>
+      </section>
+
+      <!-- Commission -->
+      <section class="cta-band">
+        <div class="wrap cta-grid">
+          <h2 data-reveal>Bring us a stone, or a story.</h2>
+          <div data-reveal>
+            <p>Heirloom resets, engagement rings, a clasp that keeps coming undone. Write to us and we'll find a time for you to come in.</p>
+            <p class="hero-links"><a href="contact.html">Book a visit</a></p>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/gsap.min.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/ScrollTrigger.min.js"></script>
+    <script src="https://unpkg.com/lenis@1.1.13/dist/lenis.min.js"></script>
+    <script src="js/products.js?v=20261126b"></script>
+    <script src="js/app.js?v=20261126b"></script>
+    <script src="js/pages.js?v=20261126b"></script>
+    <script src="js/motion.js?v=20261126b"></script>
+  </body>
+</html>
